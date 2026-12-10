@@ -1,0 +1,42 @@
+[
+  {
+    "idPengguna": "USR-001",
+    "nama": "Arsyal",
+    "email": "8888@gmail.com",
+    "password": "arsyal",
+    "kategori": [
+      {
+        "idKategori": "KAT-01",
+        "namaKategori": "Makanan & Minuman"
+      },
+      {
+        "idKategori": "KAT-02",
+        "namaKategori": "Transportasi"
+      },
+      {
+        "idKategori": "KAT-03",
+        "namaKategori": "Keperluan Kuliah"
+      },
+      {
+        "idKategori": "KAT-04",
+        "namaKategori": "Nongkrong & Hiburan"
+      }
+    ],
+    "transaksi": [
+      {
+        "tipe": "pemasukan",
+        "idTransaksi": "IN-001",
+        "nominal": 200000000.0,
+        "tanggal": "2026-12-10",
+        "catatan": "Uang Bulanan",
+        "sumber": "Orang Tua"
+      }
+    ],
+    "anggaran": [],
+    "pengingat": {
+      "idPengingat": "PNG-01",
+      "jam": "20:00",
+      "aktif": true
+    }
+  }
+]
